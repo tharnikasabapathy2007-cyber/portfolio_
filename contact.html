@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tharnika K.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="logo" href="index.html">Tharnika<span>.</span></a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle">☼</button>
+                <button class="menu-btn" id="menuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-hero reveal">
+            <span class="eyebrow">Let's connect</span>
+            <h1>Contact <span class="gradient-text">Me.</span></h1>
+            <p class="lead">Have an idea or opportunity? Let's connect.</p>
+        </section>
+
+        <section class="section contact-layout">
+            <div class="card reveal">
+                <h2>Get in Touch</h2>
+                <p>Feel free to contact me through these platforms.</p>
+
+                <div class="contact-list">
+                    <a class="contact-item" href="mailto:your.email@example.com">
+                        <span class="card-icon">✉</span>
+                        <span>Email: your.email@example.com</span>
+                    </a>
+
+                    <a class="contact-item"
+                       href="https://www.linkedin.com/"
+                       target="_blank" rel="noopener">
+                        <span class="card-icon">in</span>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a class="contact-item"
+                       href="https://github.com/"
+                       target="_blank" rel="noopener">
+                        <span class="card-icon">GH</span>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <form class="card reveal" id="contactForm" novalidate>
+                <h2>Send a Message</h2>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required
+                               placeholder="Enter your name">
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" required
+                               placeholder="Enter your email">
+                    </div>
+
+                    <div class="field full">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required
+                               placeholder="Enter subject">
+                    </div>
+
+                    <div class="field full">
+                        <label for="message">Message</label>
+                        <textarea id="message" required
+                                  placeholder="Write your message"></textarea>
+                    </div>
+
+                    <div class="field full">
+                        <button type="submit" class="btn btn-primary">
+                            Submit Message ↗
+                        </button>
+                    </div>
+                </div>
+
+                <p class="form-note">
+                    This form validates your entries. It does not send
+                    messages until an email service or backend is connected.
+                </p>
+
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© <span id="year"></span> Tharnika K.</div>
+    </footer>
+
+    <button class="back-top" id="backTop">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
